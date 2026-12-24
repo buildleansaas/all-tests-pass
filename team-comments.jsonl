@@ -1,0 +1,8 @@
+{"path":"src/credits.js","date":"2026-01-14","url":"example/pull/12","body":"This changes a customer's money but leaves no trace. Can we record who did it and how much? Support asks us every week."}
+{"path":"src/credits.js","date":"2026-01-15","url":"example/pull/12","body":"nit: I'd call this giveCredit"}
+{"path":"src/credits.js","date":"2026-02-03","url":"example/pull/19","body":"Amounts are whole cents everywhere. Please don't take dollars here and convert."}
+{"path":"src/orders.js","date":"2026-02-20","url":"example/pull/23","body":"Same as the credits change: anything that moves money needs a history entry with the staff id."}
+{"path":"src/webhook.js","date":"2026-03-02","url":"example/pull/27","body":"The provider can send this twice, so a second call has to be harmless."}
+{"path":"src/orders.js","date":"2026-03-11","url":"example/pull/31","body":"Totals should stay in cents, we got burned by rounding."}
+{"path":"src/credits.js","date":"2026-03-30","url":"example/pull/36","body":"Can this return true or false instead of throwing?"}
+{"path":"src/credits.js","date":"2026-04-08","url":"example/pull/38","body":"Let's go back to throwing on a bad amount. Two callers ignored the false."}
