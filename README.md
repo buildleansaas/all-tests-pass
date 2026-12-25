@@ -11,6 +11,7 @@ You can use any AI tool you like, set up however you like. You can also use none
 | # | Challenge | Branch | Difficulty | You hand in |
 |---|---|---|---|---|
 | 1 | [Partial refunds](https://github.com/buildleansaas/all-tests-pass/pull/1) | `challenge-1-partial-refunds` | Easy | A test, and a sentence or two |
+| 2 | [Five red tests](https://github.com/buildleansaas/all-tests-pass/pull/3) | `challenge-2-five-red-tests` | Easy | Five verdicts, with reasons |
 
 Each challenge is an open pull request in this repo. The pull request has the ticket, the rules and what to hand in. It also says how we measured the difficulty.
 
